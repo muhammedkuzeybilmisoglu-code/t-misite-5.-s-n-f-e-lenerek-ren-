@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tümisite 5. Sınıf</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #eaf4ff;
+  padding: 30px;
+}
+h1 { color: #2457a6; }
+.game {
+  display: block;
+  margin: 15px auto;
+  padding: 15px;
+  max-width: 300px;
+  background: white;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #2457a6;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+<h1>🎮 Tümisite 5. Sınıf</h1>
+<h2>Eğlenerek Öğren!</h2>
+<p>Oyunlarımızla öğrenmek artık çok eğlenceli!</p>
+
+<div id="games"></div>
+
+<script>
+const games = document.createElement("div");
+const files = Object.keys(import.meta || {});
+</script>
+</body>
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TÜMSİTE | 5. Sınıf</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e9f5ff, #f4edff);
+  color: #263653;
+}
+
+header {
+  text-align: center;
+  padding: 45px 15px;
+  background: linear-gradient(120deg, #3267db, #7955d9);
+  color: white;
+}
+
+header h1 {
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+header p {
+  font-size: 19px;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px 18px;
+}
+
+.today {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 15px #26365318;
+  margin-bottom: 25px;
+}
+
+.today h2 {
+  color: #4d5bd5;
+  margin: 0;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  text-align: center;
+  padding: 20px 8px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #4557bd;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #26365318;
+}
+
+.menu a:hover {
+  background: #e4e9ff;
+}
+
+h2.section {
+  text-align: center;
+  color: #4d5bd5;
+}
+
+.game {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 16px 0;
+  box-shadow: 0 4px 14px #26365318;
+  border-left: 6px solid #6c63df;
+}
+
+.game h3 {
+  margin: 0 0 18px;
+  font-size: 19px;
+}
+
+.play {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  text-decoration: none;
+  text-align: center;
+  background: linear-gradient(90deg, #3979e8, #8059dc);
+  color: white;
+  font-weight: bold;
+}
+
+.play:hover {
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #65718b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 TÜMSİTE'YE HOŞ GELDİN!</h1>
+  <p>ÖĞRENCİ! 🌟</p>
+</header>
+
+<main class="container">
+
+  <section class="today">
+    <h2>📚 BUGÜN NE ÖĞRENECEĞİM?</h2>
+  </section>
+
+  <nav class="menu">
+    <a href="#oyunlar">🧩 GELİŞTİRİCİ OYUNLARI</a>
+    <a href="#topluluk">👥 TOPLULUK OYUNLARI</a>
+  </nav>
+
+  <h2 class="section" id="oyunlar">🏆 OYUNLARIMIZ</h2>
+
+  <div class="game">
+    <h3>🚦 KIRMIZI IŞIK YEŞİL IŞIK AÇI OYUNU</h3>
+    <a class="play" href="oyun1.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>📐 MATEMATİK OK NİŞAN ANTRENMANI</h3>
+    <a class="play" href="oyun2.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>🚂 NİCECİTY AÇI TRENİ</h3>
+    <a class="play" href="oyun3.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>🚪 DOORS MATEMATİK OYUNU</h3>
+    <a class="play" href="oyun4.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>❄️ BUZUL HAYATTA KALMA</h3>
+    <a class="play" href="oyun5.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>🏫 BÜYÜK SINAV OKUL (MOBİLYOKTUR)</h3>
+    <a class="play" href="oyun6.html">HEMEN OYNA</a>
+  </div>
+
+  <div class="game">
+    <h3>⚽ AÇI FUTBOL PENALTI</h3>
+    <a class="play" href="oyun7.html">HEMEN OYNA</a>
+  </div>
+
+  <section id="topluluk" class="today">
+    <h2>👥 TOPLULUK OYUNLARI</h2>
+    <p>Yakında burada yeni oyunlar olacak!</p>
+  </section>
+
+</main>
+
+<footer>
+  © TÜMSİTE 5. SINIF | Eğlenerek Öğren 💙
+</footer>
+
+</body>
+</html>
+
