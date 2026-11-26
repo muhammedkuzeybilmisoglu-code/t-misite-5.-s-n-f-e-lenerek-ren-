@@ -83,18 +83,28 @@ header p {
   margin-top: 35px;
 }
 
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
 .game {
   background: white;
   border-radius: 16px;
   padding: 22px;
-  margin: 16px 0;
   box-shadow: 0 4px 14px #26365318;
   border-left: 6px solid #6c63df;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 170px;
 }
 
 .game h3 {
   margin: 0 0 18px;
   font-size: 19px;
+  line-height: 1.4;
 }
 
 .play {
@@ -123,6 +133,7 @@ footer {
   header h1 {
     font-size: 26px;
   }
+
   .menu {
     grid-template-columns: 1fr;
   }
@@ -150,42 +161,46 @@ footer {
 
   <h2 class="section" id="oyunlar">🏆 GELİŞTİRİCİ OYUNLARI</h2>
 
-  <div class="game">
-    <h3>🚦 KIRMIZI IŞIK YEŞİL IŞIK – AÇI OYUNU</h3>
-    <a class="play" href="Kırmızı Işık, Yeşil Işık – Açı Oyunu (3) (1).html">OYNA</a>
-  </div>
+  <section class="games">
 
-  <div class="game">
-    <h3>🎯 MATEMATİK OK NİŞAN ANTRENMANI</h3>
-    <a class="play" href="mat_akm_nisan_antrenmani (1)(1) (1).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>🚦 KIRMIZI IŞIK YEŞİL IŞIK – AÇI OYUNU</h3>
+      <a class="play" href="Kırmızı Işık, Yeşil Işık – Açı Oyunu (3) (1).html">OYNA</a>
+    </div>
 
-  <div class="game">
-    <h3>🚂 NICECITY AÇI TRENİ</h3>
-    <a class="play" href="NiceCity_Aci_Treni (1) (4).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>🎯 MATEMATİK OK NİŞAN ANTRENMANI</h3>
+      <a class="play" href="mat_akm_nisan_antrenmani (1)(1) (1).html">OYNA</a>
+    </div>
 
-  <div class="game">
-    <h3>🚪 DOORS MATEMATİK OYUNU</h3>
-    <a class="play" href="doors_matematik_oteli_3d_fps (2).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>🚂 NICECITY AÇI TRENİ</h3>
+      <a class="play" href="NiceCity_Aci_Treni (1) (4).html">OYNA</a>
+    </div>
 
-  <div class="game">
-    <h3>❄️ BUZUL HAYATTA KALMA</h3>
-    <a class="play" href="Buzul_Hayatta_Kalma_-_Gelişmiş_Sürüm_3D (1).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>🚪 DOORS MATEMATİK OYUNU</h3>
+      <a class="play" href="doors_matematik_oteli_3d_fps (2).html">OYNA</a>
+    </div>
 
-  <div class="game">
-    <h3>🏫 BÜYÜK SINAV TÜM OKUL</h3>
-    <a class="play" href="buyuk_sinav_tum_okul (2).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>❄️ BUZUL HAYATTA KALMA</h3>
+      <a class="play" href="Buzul_Hayatta_Kalma_-_Gelişmiş_Sürüm_3D (1).html">OYNA</a>
+    </div>
 
-  <div class="game">
-    <h3>⚽ AÇI FUTBOL PENALTI</h3>
-    <a class="play" href="3d_futbol_penalt_rastgele_eventler_3d_final_sahnesi (4).html">OYNA</a>
-  </div>
+    <div class="game">
+      <h3>🏫 BÜYÜK SINAV TÜM OKUL</h3>
+      <a class="play" href="buyuk_sinav_tum_okul (2).html">OYNA</a>
+    </div>
 
-  <section class="today" id="topluluk">
+    <div class="game">
+      <h3>⚽ AÇI FUTBOL PENALTI</h3>
+      <a class="play" href="3d_futbol_penalt_rastgele_eventler_3d_final_sahnesi (4).html">OYNA</a>
+    </div>
+
+  </section>
+
+  <section class="today" id="topluluk" style="margin-top:30px">
     <h2>👥 TOPLULUK OYUNLARI</h2>
     <p>Yakında burada yeni oyunlar olacak!</p>
   </section>
